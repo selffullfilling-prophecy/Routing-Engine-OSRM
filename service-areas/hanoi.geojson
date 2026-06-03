@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "hanoi",
+        "note": "MVP approximate service area, not an official administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [105.70, 20.90],
+            [106.05, 20.90],
+            [106.05, 21.15],
+            [105.70, 21.15],
+            [105.70, 20.90]
+          ]
+        ]
+      }
+    }
+  ]
+}
+

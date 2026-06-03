@@ -1,0 +1,37 @@
+cities:
+  hanoi:
+    name: "Hà Nội"
+    slug: "hanoi"
+    osrm_port: 5001
+    service_area_path: "service-areas/hanoi.geojson"
+    raw_map_path: "osrm-data/cities/hanoi/raw/hanoi.osm.pbf"
+    osrm_build_dir: "osrm-data/cities/hanoi/build"
+    osrm_base_path: "osrm-data/cities/hanoi/build/hanoi.osrm"
+    hex_input_path: "data/input/hanoi/hex_zones.csv"
+    matrix_output_path: "data/output/hanoi/hex_route_matrix.csv"
+    report_output_path: "data/reports/hanoi/route_quality_report.md"
+
+  danang:
+    name: "Đà Nẵng"
+    slug: "danang"
+    osrm_port: 5002
+    service_area_path: "service-areas/danang.geojson"
+    raw_map_path: "osrm-data/cities/danang/raw/danang.osm.pbf"
+    osrm_build_dir: "osrm-data/cities/danang/build"
+    osrm_base_path: "osrm-data/cities/danang/build/danang.osrm"
+    hex_input_path: "data/input/danang/hex_zones.csv"
+    matrix_output_path: "data/output/danang/hex_route_matrix.csv"
+    report_output_path: "data/reports/danang/route_quality_report.md"
+
+  hochiminh:
+    name: "Hồ Chí Minh"
+    slug: "hochiminh"
+    osrm_port: 5003
+    service_area_path: "service-areas/hochiminh.geojson"
+    raw_map_path: "osrm-data/cities/hochiminh/raw/hochiminh.osm.pbf"
+    osrm_build_dir: "osrm-data/cities/hochiminh/build"
+    osrm_base_path: "osrm-data/cities/hochiminh/build/hochiminh.osrm"
+    hex_input_path: "data/input/hochiminh/hex_zones.csv"
+    matrix_output_path: "data/output/hochiminh/hex_route_matrix.csv"
+    report_output_path: "data/reports/hochiminh/route_quality_report.md"
+

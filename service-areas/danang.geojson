@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "danang",
+        "note": "MVP approximate service area, not an official administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [108.05, 15.95],
+            [108.35, 15.95],
+            [108.35, 16.18],
+            [108.05, 16.18],
+            [108.05, 15.95]
+          ]
+        ]
+      }
+    }
+  ]
+}
+

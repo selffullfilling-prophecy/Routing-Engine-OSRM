@@ -1,0 +1,17 @@
+osrm:
+  image: "ghcr.io/project-osrm/osrm-backend"
+  profile: "/opt/car.lua"
+  algorithm: "mld"
+  default_host: "127.0.0.1"
+  batch_size: 50
+  request_timeout_seconds: 30
+
+source_map:
+  name: "vietnam-latest"
+  url: "https://download.geofabrik.de/asia/vietnam-latest.osm.pbf"
+  md5_url: "https://download.geofabrik.de/asia/vietnam-latest.osm.pbf.md5"
+  path: "osrm-data/source/vietnam-latest.osm.pbf"
+
+hex:
+  h3_resolution: 8
+

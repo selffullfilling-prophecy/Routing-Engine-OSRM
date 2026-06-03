@@ -1,0 +1,8 @@
+requests
+pandas
+pydantic
+pyyaml
+h3
+shapely
+pytest
+

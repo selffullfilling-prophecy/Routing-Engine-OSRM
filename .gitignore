@@ -1,0 +1,16 @@
+osrm-data/source/*.osm.pbf
+osrm-data/source/*.md5
+osrm-data/cities/**/raw/*.osm.pbf
+osrm-data/cities/**/build/*
+data/input/**/*.csv
+data/output/**/*.csv
+data/reports/**/*.md
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+
+!.gitkeep
+!**/.gitkeep
+

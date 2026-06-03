@@ -1,0 +1,28 @@
+services:
+  osrm-hanoi:
+    image: ghcr.io/project-osrm/osrm-backend
+    container_name: osrm-hanoi
+    ports:
+      - "5001:5000"
+    volumes:
+      - ./osrm-data/cities/hanoi/build:/data
+    command: osrm-routed --algorithm mld /data/hanoi.osrm
+
+  osrm-danang:
+    image: ghcr.io/project-osrm/osrm-backend
+    container_name: osrm-danang
+    ports:
+      - "5002:5000"
+    volumes:
+      - ./osrm-data/cities/danang/build:/data
+    command: osrm-routed --algorithm mld /data/danang.osrm
+
+  osrm-hochiminh:
+    image: ghcr.io/project-osrm/osrm-backend
+    container_name: osrm-hochiminh
+    ports:
+      - "5003:5000"
+    volumes:
+      - ./osrm-data/cities/hochiminh/build:/data
+    command: osrm-routed --algorithm mld /data/hochiminh.osrm
+

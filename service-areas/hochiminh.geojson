@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "city": "hochiminh",
+        "note": "MVP approximate service area, not an official administrative boundary."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [106.50, 10.60],
+            [106.90, 10.60],
+            [106.90, 10.95],
+            [106.50, 10.95],
+            [106.50, 10.60]
+          ]
+        ]
+      }
+    }
+  ]
+}
+
